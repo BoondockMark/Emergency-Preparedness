@@ -90,7 +90,7 @@ sources:
 ## What to look for outside a house
 
 <figure class="figure figure--full figure--diagram figure--contain" aria-labelledby="house-caption">
-<img src="../assets/handouts/HZD-001/house-warning-signs.svg" alt="Three drawings show a house shifted on its foundation, a bowed wall below a sagging roof, and a footing exposed by flood erosion.">
+<img src="../assets/handouts/HZD-001/house-warning-signs.svg" alt="Three drawings show a house wall shifted sideways, exposing a concrete ledge and a gap at the corner, a roof dipping between its ends and a wall bowing away from a dashed vertical guide, and a footing with soil washed away beneath it beside a footing still set in the ground.">
 <figcaption id="house-caption">Movement at the foundation, walls, roof, or supporting ground can make a house unsafe.</figcaption>
 </figure>
 
