@@ -116,7 +116,7 @@ Follow official reentry instructions. If you suspect structural damage, stay out
 ## What to look for on roads and slopes
 
 <figure class="figure figure--full figure--diagram figure--contain" aria-labelledby="road-caption">
-<img src="../assets/handouts/HZD-001/road-warning-signs.svg" alt="Three drawings show a step across cracked pavement, an overhanging road edge above washed-out soil, and falling debris from a slope with a leaning tree.">
+<img src="../assets/handouts/HZD-001/road-warning-signs.svg" alt="Three drawings show lane stripes interrupted at a pavement step, asphalt overhanging an eroded bank above water, and a hillside scar with a tilted tree and debris across the road.">
 <figcaption id="road-caption">Look for raised or sunken pavement, missing soil under the road, and movement on nearby slopes.</figcaption>
 </figure>
 
