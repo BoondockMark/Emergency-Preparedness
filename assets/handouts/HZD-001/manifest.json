@@ -19,6 +19,16 @@
       "alt": "Three drawings show a step across cracked pavement, an overhanging road edge above washed-out soil, and falling debris from a slope with a leaning tree.",
       "caption": "Look for raised or sunken pavement, missing soil under the road, and movement on nearby slopes.",
       "decorative": false
+    },
+    {
+      "file": "road-crack-patterns.svg",
+      "type": "diagram",
+      "creator": "OpenAI Codex",
+      "source": "Original vector drawing for this handout",
+      "license": "Distributed under the repository license (GPL-3.0)",
+      "alt": "Three drawings show curved cracks around a sunken patch, a narrow strip of interconnected cracks in a tire track, and a slope cracking above a dropped shoulder.",
+      "caption": "Check the location of the cracks and whether the pavement or the ground beside it has changed shape.",
+      "decorative": false
     }
   ]
 }

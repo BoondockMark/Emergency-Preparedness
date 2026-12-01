@@ -4,7 +4,7 @@ title: House and Road Damage After Quakes or Floods
 section: Hazard Guides
 sectionNumber: 7
 status: draft
-version: 0.1
+version: 0.2
 lastReviewed: 2026-11-30
 reviewers:
   editor: unassigned
@@ -62,6 +62,26 @@ sources:
     organization: Federal Highway Administration
     url: https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-22-110.pdf
     accessDate: 2026-11-30
+  - type: web
+    title: Sinkholes in Western Maryland
+    organization: Maryland Geological Survey
+    url: https://www.mgs.md.gov/geology/geohazards/sinkholes_in_maryland.html
+    accessDate: 2026-11-30
+  - type: web
+    title: Geotechnical Aspects of Pavements, Chapter 8
+    organization: Federal Highway Administration
+    url: https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/08.cfm
+    accessDate: 2026-11-30
+  - type: web
+    title: Distress Identification Manual, Chapter 1
+    organization: Federal Highway Administration
+    url: https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/13092/001.cfm
+    accessDate: 2026-11-30
+  - type: web
+    title: Landslide Hazards in California
+    organization: California Geological Survey
+    url: https://www.conservation.ca.gov/cgs/documents/education-resources/LandslideHazardsInCA_EM_ADA.pdf
+    accessDate: 2026-11-30
 ---
 <p class="lede">After an earthquake or heavy flooding, look for these warning signs from stable, dry ground at a safe distance.</p>
 
@@ -89,7 +109,7 @@ Follow official reentry instructions. If you suspect structural damage, stay out
 <!-- pagebreak -->
 <!-- page-title: Warning Signs on Roads and Slopes -->
 
-<p class="lede">Look ahead for changes in the road surface, at bridge ends, and on slopes above or below the road.</p>
+<p class="lede">Look ahead for changes in the road surface, at bridge ends, and on slopes above or below the road. See page 3 for closer detail on cracks, dips, and slope movement.</p>
 
 <div class="warning warning--danger"><strong>Turn around if a road is flooded, damaged, or closed.</strong> Never drive or walk through floodwater or around a barricade. Water can hide missing pavement, a washed-out roadbed, or a deep drop.</div>
 
@@ -111,3 +131,32 @@ Turn around when safe and use an open route. Keep away from damaged edges, slope
 Report other hazards to local public works or the responsible road agency. From a safe spot, give the road name, nearest cross street or landmark, and what you saw. Take photos only if you can do so without approaching the hazard or standing in traffic.
 
 <div class="sources"><p><a href="https://www.weather.gov/safety/flood-turn-around-dont-drown">National Weather Service flood safety</a> · <a href="https://www.usgs.gov/programs/landslide-hazards/what-are-signs-landslide-development-what-do-i-do-if-a-landslide-occurs">USGS landslide warning signs</a> · <a href="https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-22-110.pdf">FHWA earthquake roadway and bridge damage report</a> · <a href="https://www.lhhcity.org/142/Contact">La Habra Heights emergency contact</a> and <a href="https://www.lhhcity.org/167/Public-Works">Public Works</a>. Accessed Nov. 30, 2026.</p></div>
+
+<!-- pagebreak -->
+<!-- page-title: Road Cracks, Dips, and Slope Movement -->
+
+<p class="lede">From a safe place, look at where the changes are and which signs appear together.</p>
+
+<div class="warning warning--danger"><strong>Keep away from a new dip, an opening, or moving ground.</strong> Stay clear of the surrounding cracked pavement and shoulder. Never walk or drive over a suspect area to test it, or approach the edge to tap, probe, or measure it.</div>
+
+<figure class="figure figure--full figure--diagram figure--contain" aria-labelledby="road-detail-caption">
+<img src="../assets/handouts/HZD-001/road-crack-patterns.svg" alt="Three drawings show curved cracks around a sunken patch, a narrow strip of interconnected cracks in a tire track, and a slope cracking above a dropped shoulder.">
+<figcaption id="road-detail-caption">Check the location of the cracks and whether the pavement or the ground beside it has changed shape.</figcaption>
+</figure>
+
+## When pavement may be losing support
+
+- **Cracks around a low spot.** Watch for new curved or ring-shaped cracks around a sagging patch. A roughly bowl-shaped dip, water pooling where it usually drains, or a hole that is already growing makes the area more concerning.
+- **Cracks where tires usually travel.** A mesh of small, connected cracks in a tire track can form from repeated traffic. Give extra attention to a new dip, a step across a crack, or a shoulder that has dropped. A crack pattern alone cannot identify the cause or show whether the road is safe.
+- **Water or a nearby drain.** Note water seeping through cracks or an unusually wet patch near a manhole or drain, especially if the surface there has sunk. Leaking pipes and floodwater can wash away soil under pavement. A natural sinkhole or settling soil can leave a similar dip.
+
+## When the whole slope may be moving
+
+- **Look uphill and downhill from a safe location.** Watch for a new or widening crack along the top of a slope or the road edge, a dropped downhill shoulder, or ground bulging into a ditch. Freshly exposed soil, new seepage, or mud and rocks reaching the road can be further clues.
+- **Notice what moved with the ground.** A guardrail that has dropped or shifted out of line, a newly leaning pole or tree, or a bulging retaining wall makes nearby cracks and dips more concerning. A slope can fail with little warning.
+
+## What to report
+
+From a safe place, report the road and nearest landmark, when you noticed the change, and any widening, sinking, flowing water, or debris you observed. Call 911 for immediate danger. Report other hazards promptly to the responsible road agency. Leave assessment and clearance to officials.
+
+<div class="sources"><p><a href="https://www.mgs.md.gov/geology/geohazards/sinkholes_in_maryland.html">Maryland Geological Survey sinkhole signs</a> · FHWA <a href="https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/13092/001.cfm">pavement distress manual</a> (May 2014) and <a href="https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/08.cfm">soil support guidance</a> · <a href="https://www.conservation.ca.gov/cgs/documents/education-resources/LandslideHazardsInCA_EM_ADA.pdf">California Geological Survey landslide hazards</a> · <a href="https://www.usgs.gov/programs/landslide-hazards/what-are-signs-landslide-development-what-do-i-do-if-a-landslide-occurs">USGS landslide warning signs</a>. Accessed Nov. 30, 2026.</p></div>
