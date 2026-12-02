@@ -140,7 +140,7 @@ Report other hazards to local public works or the responsible road agency. From 
 <div class="warning warning--danger"><strong>Keep away from a new dip, an opening, or moving ground.</strong> Stay clear of the surrounding cracked pavement and shoulder. Never walk or drive over a suspect area to test it, or approach the edge to tap, probe, or measure it.</div>
 
 <figure class="figure figure--full figure--diagram figure--contain" aria-labelledby="road-detail-caption">
-<img src="../assets/handouts/HZD-001/road-crack-patterns.svg" alt="Three drawings show curved cracks around a sunken patch, a narrow strip of interconnected cracks in a tire track, and a slope cracking above a dropped shoulder.">
+<img src="../assets/handouts/HZD-001/road-crack-patterns.svg" alt="Three drawings show curved cracks around a puddle in a shallow dip, interconnected cracks in a narrow tire track, and an uphill crack above a dropped shoulder and guardrail.">
 <figcaption id="road-detail-caption">Check the location of the cracks and whether the pavement or the ground beside it has changed shape.</figcaption>
 </figure>
 
