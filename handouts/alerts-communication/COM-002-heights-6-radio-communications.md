@@ -3,7 +3,7 @@ code: COM-002
 title: Radio Usage and Etiquette
 section: Alerts & Communication
 sectionNumber: 2
-status: approved
+status: under-review
 version: 0.3
 lastReviewed: 2026-10-23
 reviewers:
@@ -109,7 +109,9 @@ sources:
 <li><strong>Call and identify:</strong> “Net Control, [callsign].” Release and wait for “Go ahead.” If unanswered, pause and try once more.</li>
 <li><strong>Report</strong> location, observation, time, threats, action taken, and help needed. Identify unconfirmed information.</li>
 <li><strong>Confirm.</strong> Read back critical details; ask “Say again” if unclear. End with your callsign; resume monitoring.</li>
-</o<div class="local-info"><strong>Fire Watch identification:</strong> Use your assigned three-digit callsign and any legally required station ID. Address city personnel by title. Outside a net, call the member directly: “145, 238.” Wait for “This is 238, go ahead.”</div>div>
+</ol>
+
+<div class="local-info"><strong>Fire Watch identification:</strong> Use your assigned three-digit callsign and any legally required station ID. Address city personnel by title. Outside a net, call the member directly: “145, 238.” Wait for “This is 238, go ahead.”</div>
 
 ## Give emergency traffic priority
 
@@ -146,7 +148,9 @@ sources:
 </div>
 </div>
 
-<h2>Monitor updates and check<div class="local-info"><strong>Net Control updates:</strong>&nbsp;<br><span style="letter-spacing: 0.03em;">High activity: :00, :15, :30, :45; <br>quieter: :00, :30; <br>stand-down: :00 hourly. <br>Hold routine calls for updates; follow current net instructions.</span></div></h2>
+## Monitor updates and check out
+
+<div class="local-info"><strong>Net Control updates:</strong> High activity: :00, :15, :30, :45; quieter: :00, :30; stand-down: :00 hourly. Hold routine calls for updates; follow current net instructions.</div>
 
 <p>Ask to check out or report a channel/radio change before leaving the net. After duty, report equipment problems and recharge. Neighborhood radio coordination does not replace official emergency instructions.</p>
 
@@ -156,8 +160,9 @@ sources:
 <!-- pagebreak -->
 <!-- page-title: Scheduled Check In Net Script -->
 
-<p class="lede">Use a check-in net to practice the same speaking order and acknowledgments needed during an emergency.&nbsp;<!--<div class="local-info"--><strong>Local script examples:</strong> Confirm Heights 6, callsign 172, the Saturday 1800 schedule, and the ten-minute duration before use. Substitute the assigned operator, channel, date, and actual times. Times below use local 24-hour time. Include any legally required station identification.div&gt;
-</p>
+<p class="lede">Use a check-in net to practice the same speaking order and acknowledgments needed during an emergency.</p>
+
+<div class="local-info"><strong>Local script examples:</strong> Confirm Heights 6, callsign 172, the Saturday 1800 schedule, and the ten-minute duration before use. Substitute the assigned operator, channel, date, and actual times. Times below use local 24-hour time. Include any legally required station identification.</div>
 
 ## Open the net
 
@@ -191,7 +196,9 @@ When ready: “145, go ahead with your traffic.”</p>
 <!-- pagebreak -->
 <!-- page-title: Emergency Net Control Script -->
 
-<p class="lede">Keep emergency traffic moving first. Use short transmissions, release to listen, and record messages and follow-up actions.</<div class="local-info"><strong>Activation and closure:</strong> Use the team's designated Net Control and incident coordination process. Replace bracketed fields with confirmed information. An emergency net has no automatic ten-minute end. Include required station identification.</div>div>
+<p class="lede">Keep emergency traffic moving first. Use short transmissions, release to listen, and record messages and follow-up actions.</p>
+
+<div class="local-info"><strong>Activation and closure:</strong> Use the team's designated Net Control and incident coordination process. Replace bracketed fields with confirmed information. An emergency net has no automatic ten-minute end. Include required station identification.</div>
 
 ## Activate or change from a check in net
 
