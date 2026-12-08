@@ -4,8 +4,8 @@ title: Rumor Control and Verifying Emergency Information
 section: Alerts & Communication
 sectionNumber: 2
 status: draft
-version: 0.1
-lastReviewed: 2026-09-25
+version: 0.3
+lastReviewed: 2026-12-08
 reviewers:
   editor: unassigned
   subjectMatter: unassigned
@@ -20,18 +20,51 @@ sources:
     organization: Ready.gov
     url: https://www.ready.gov/alerts
     accessDate: 2026-09-25
+  - type: web
+    title: SIFT (The Four Moves)
+    organization: Mike Caulfield
+    url: https://hapgood.us/2019/06/19/sift-the-four-moves/
+    publicationDate: 2019-06-19
+  - type: web
+    title: "Advisory Message: Weather Advisory"
+    organization: City of La Habra Heights via Nixle
+    url: https://local.nixle.com/alert/12871893/
+    publicationDate: 2026-11-30
+  - type: local
+    title: "Storm Alert: Heavy Rain Expected Tonight Through Tuesday Night"
+    provider: City of La Habra Heights
+    location: City of La Habra Heights newsletter, November 30, 2026 issue
+    receivedDate: 2026-11-30
+  - type: local
+    title: "Storm Alert: Heavy Rain Expected Wednesday Through Friday Morning"
+    provider: City of La Habra Heights
+    location: City of La Habra Heights newsletter, December 23, 2025 issue
+    receivedDate: 2025-12-23
+  - type: web
+    title: Emergency Notifications
+    organization: Ready LA County
+    url: https://ready.lacounty.gov/emergency-notifications/
+  - type: local
+    title: Evacuation Job Aid (2026, version 2)
+    provider: Los Angeles County Office of Emergency Management
+    location: Attachment to Follow Up - OA Genasys EVAC Training, October 26, 2026
+    receivedDate: 2026-10-26
+  - type: web
+    title: An Inside Look at Disaster Resources
+    organization: 211 LA
+    url: https://211la.org/articles/inside-look-disaster-resources
 ---
 <p class="lede">Pause before you pass along an emergency claim. Find the original message, check it against a current official source, and share only what people need to act safely.</p>
 
 <div class="warning"><strong>Do not let verification delay protective action.</strong> If a current official alert tells you to evacuate, shelter, or avoid an area, follow it immediately. Call 911 for immediate danger. Do not wait for a neighbor, group chat, or social-media post to agree.</div>
 
-## Use the SIFT check
+## Use SIFT to check emergency claims
 
 <ol class="procedure">
-<li><strong>Stop.</strong> Do not react to a headline, screenshot, cropped video, forwarded voice message, or urgent request to “share with everyone.” Ask: What exact claim would I be repeating?</li>
-<li><strong>Identify the source.</strong> Find the person or organization that first published the claim. A familiar sender is not necessarily the original source.</li>
-<li><strong>Find official coverage.</strong> Check the responsible public agency's website, verified account, alert, or recorded information line. When safety and time allow, confirm through a second official source.</li>
-<li><strong>Trace the context.</strong> Open the original message. Check its issue time, location, map boundaries, links, and whether a newer official update replaced it.</li>
+<li><strong>Stop.</strong> Before forwarding a screenshot, video, voice message, or urgent post, ask what exact claim you would be repeating.</li>
+<li><strong>Investigate the source.</strong> Who issued the message? Is that agency responsible for this type of instruction in the area it names?</li>
+<li><strong>Find official coverage.</strong> Open a known agency website or alert channel directly. Use the agency's published number for recorded updates if available. A second official channel can confirm what was issued if time and safety allow.</li>
+<li><strong>Trace the claim to its original context.</strong> Find the original notice on the official channel. Compare the issuing agency, date, time, and exact zone or map boundary. If reports conflict, check the latest update from the responsible agency for that zone.</li>
 </ol>
 
 <div class="grid">
@@ -61,18 +94,20 @@ sources:
 
 ## Share without adding confusion
 
-<p>Use plain attribution: <strong>“At [time], [agency] said [instruction] for [location]. Check [official source] for updates.”</strong> Link to the original when possible. Do not crop away the issuer, date, map legend, or safety instructions. Do not guess why an alert was sent, declare an area safe, or turn an observation into an official instruction.</p>
+<p>Use plain attribution. <strong>“On [date] at [time], [agency] issued [exact instruction] for [zone or location]. Check [official source] for updates.”</strong> Link to the original and keep the issuer, date, map legend, and instructions intact. Only the responsible agency can issue an all-clear.</p>
+
+<p><strong>Example.</strong> A forwarded map says “evacuation order.” The latest agency notice lists your zone under an “evacuation warning.” Relay “evacuation warning” with the zone, issue time, and official link. Follow any protective instructions in the current notice immediately.</p>
+
+<p>See COM-003 for setting up alerts and COM-004 for finding official information during an incident.</p>
 
 <!-- pagebreak -->
 
-## When a claim is not confirmed
+## Handle unconfirmed, false, or outdated claims
 
 <ol class="procedure">
-<li><strong>Do not amplify it.</strong> Repeating a false claim—even to criticize it—can spread it farther.</li>
-<li><strong>Save and route it.</strong> Note the exact claim, source, and timestamp without reposting it. Match the topic to the responsible agency: incident instructions, roads, utilities, schools, or public health.</li>
-<li><strong>Ask safely.</strong> Use the agency's published non-emergency contact or rumor-reporting channel. Keep 911 free for immediate threats to life or property.</li>
-<li><strong>Correct with evidence.</strong> Share the current official information and link. Avoid shaming the person who sent the claim.</li>
-<li><strong>Update the same audience.</strong> If you shared information that became wrong or outdated, clearly correct it wherever you posted it.</li>
+<li><strong>Record the result.</strong> Use <em>unconfirmed</em> if evidence is lacking, <em>false</em> if reliable evidence contradicts the claim, and <em>outdated</em> if a newer update supersedes it.</li>
+<li><strong>Keep it private and route it.</strong> Save the claim, source, and time without reposting. For rumor checks, use the contact in the current official advisory or the agency's published non-emergency contact.</li>
+<li><strong>Correct where you shared it.</strong> Give the same audience the current official instruction and link. Avoid repeating the rumor or naming the person who shared it.</li>
 </ol>
 
 ## Quick verification record
@@ -84,25 +119,22 @@ sources:
 <tr><td>Original source / link</td><td>________________________________________</td></tr>
 <tr><td>Issue time, update time, and place</td><td>________________________________________</td></tr>
 <tr><td>Responsible agency / source checked</td><td>________________________________________</td></tr>
+<tr><td>Checked at (date and time)</td><td>________________________________________</td></tr>
 <tr><td>Result</td><td>☐ Confirmed &nbsp; ☐ False &nbsp; ☐ Outdated &nbsp; ☐ Unconfirmed</td></tr>
 </tbody>
 </table>
 
 <div class="local-info">
-<p><strong>COMPLETE ONLY AFTER LOCAL VERIFICATION</strong></p>
-<p><strong>Emergency authority / alerts page:</strong> _________________________________<br>
-<strong>Official non-emergency information line:</strong> _______________________________<br>
-<strong>Rumor-control page, if provided:</strong> _____________________________________<br>
-<strong>Verified by / date:</strong> _____________________________ / __________________</p>
+<p><strong>City.</strong> See <a href="https://www.lhhcity.org/283/Ready-LHH">lhhcity.org/283/Ready-LHH</a> or text <strong>AlertLHH</strong> to <strong>888777</strong> for Nixle alerts. For general questions during business hours, call City Hall at <strong>562-694-6302</strong>.</p>
+<p><strong>County.</strong> Sign up for <a href="https://alert.lacounty.gov/">Alert LA County</a> at <strong>alert.lacounty.gov</strong>. Check your address or zone on the public evacuation map at <a href="https://protect.genasys.com/">protect.genasys.com</a>. Call <strong>211</strong> for disaster information and referrals. Call <strong>911</strong> for immediate danger.</p>
 </div>
 
 ## Protect people while checking
 
 <div class="checklist"><ul>
-<li>Keep names, home addresses, medical details, and absence information private.</li>
-<li>Do not call a number or open a link supplied only in the questionable message.</li>
-<li>Do not travel into a closed or dangerous area to confirm a report.</li>
+<li>Keep names, addresses, medical details, and information about who is away private.</li>
+<li>Use known sources for links and phone numbers. Stay out of closed or dangerous areas.</li>
 <li>Label firsthand observations clearly, and keep checking as conditions change.</li>
 </ul></div>
 
-<div class="sources">Sources: FEMA, “Rumor Response”; Ready.gov, “Alerts and Warnings.” Accessed September 25, 2026.</div>
+<div class="sources"><a href="https://hapgood.us/2019/06/19/sift-the-four-moves/">Caulfield, SIFT</a>. FEMA and Ready.gov. <a href="https://local.nixle.com/alert/12871893/">City storm notices</a>. <a href="https://ready.lacounty.gov/emergency-notifications/">Ready LA County</a>. County OEM, <em>Evacuation Job Aid</em>. <a href="https://211la.org/articles/inside-look-disaster-resources">211 LA disaster resources</a>.</div>
