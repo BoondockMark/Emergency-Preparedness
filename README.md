@@ -62,6 +62,12 @@ and application tests belong to BinderPress. Its [README](https://github.com/Boo
 [editor guide](https://github.com/BoondockMark/BinderPress/blob/main/docs/EDITOR.md) document the visual editor, source editing, images, conflict handling, review
 dashboard, PDF proofs, and Save & PR.
 
+## Training appendix
+
+The [Training Appendix](docs/training/README.md) contains printable facilitator
+packets for binder topics. Print these separately and file them behind a
+**Training** divider.
+
 ## Private pages
 
 Installation links a sibling `Emergency-Preparedness-Private` checkout when it
