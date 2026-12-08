@@ -154,6 +154,8 @@ sources:
 
 <p>Ask to check out or report a channel/radio change before leaving the net. After duty, report equipment problems and recharge. Neighborhood radio coordination does not replace official emergency instructions.</p>
 
+<p><strong>Practice.</strong> See <a href="https://github.com/BoondockMark/Emergency-Preparedness/blob/main/docs/training/README.md#verify-before-you-relay">Verify Before You Relay</a> in the Training Appendix for a directed-net tabletop and optional live-radio drill.</p>
+
 <div class="sources">Fire Watch brief and supplied pages. Verify local procedures. Programming: COM-009; UV-PRO: COM-008.</div>
 
 

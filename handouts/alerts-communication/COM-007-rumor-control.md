@@ -98,7 +98,7 @@ sources:
 
 <p><strong>Example.</strong> A forwarded map says “evacuation order.” The latest agency notice lists your zone under an “evacuation warning.” Relay “evacuation warning” with the zone, issue time, and official link. Follow any protective instructions in the current notice immediately.</p>
 
-<p>See COM-003 for setting up alerts and COM-004 for finding official information during an incident.</p>
+<p>See COM-003 for setting up alerts and COM-004 for finding official information during an incident. Practice SIFT with <a href="https://github.com/BoondockMark/Emergency-Preparedness/blob/main/docs/training/README.md#verify-before-you-relay">Verify Before You Relay</a> in the Training Appendix.</p>
 
 <!-- pagebreak -->
 
